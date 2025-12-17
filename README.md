@@ -19,5 +19,5 @@ A Salesforce Case Management System combining Admin setup and Developer enhancem
 - Reports & Dashboards
 
 ## Author
-**Vasavi Narkidimilli**  
-Email: narkidimillivasavi1234@gmail.com
+**Nagamani Vemula**  
+Email: manithallivemula13@gmail.com 
